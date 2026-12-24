@@ -1,3 +1,5 @@
+> Publicado y mantenido por [omaligam](https://github.com/omaligam). Versión renombrada: origen y licencia en [ORIGEN.md](ORIGEN.md).
+
 # OpenArt Ad Variation
 
 Create and revise complete presenter-led ads through OpenArt MCP, with editor-independent creative guidance.
